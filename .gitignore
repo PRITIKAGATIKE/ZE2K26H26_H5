@@ -1,0 +1,27 @@
+# Ignore datasets, downloaded models, virtual environments, caches, and secrets
+data/
+models/
+.env
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.zip
+*.db
+*.db-wal
+*.db-shm
+
+# Android Studio / Gradle local build artefacts
+android_app/.gradle/
+android_app/build/
+android_app/app/build/
+android_app/local.properties
+android_app/.idea/
+
+# Keep submission artefacts tracked!
+!submission/
+!submission/H5_answers.jsonl
+!submission/H5_visit_list.csv
+!submission/H5_footprint.json

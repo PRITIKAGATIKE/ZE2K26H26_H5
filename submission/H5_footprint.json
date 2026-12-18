@@ -1,0 +1,10 @@
+{
+  "model_names": [
+    "Qwen2.5-1.5B-Instruct q4_k_m",
+    "intfloat/multilingual-e5-small"
+  ],
+  "model_size_mb": 1552.32,
+  "peak_ram_mb": 3027.81,
+  "median_latency_ms_cpu": 10953.58,
+  "offline": true
+}
